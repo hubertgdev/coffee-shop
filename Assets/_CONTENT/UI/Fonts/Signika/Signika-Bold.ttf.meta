@@ -1,0 +1,25 @@
+fileFormatVersion: 2
+guid: 8c2d10a9aceca0b4ea1930199771cadb
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Signika
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a8ae62fb36a42a54e84f9cf1b06dcfc7, type: 3}
+  - {fileID: 12800000, guid: f20bc79d11a9db4449ee826ed15d9abc, type: 3}
+  - {fileID: 12800000, guid: d53a8d3f182ef0a409d402b27a912775, type: 3}
+  - {fileID: 12800000, guid: dac705c8df6ac494fb0aa42a510da84b, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
