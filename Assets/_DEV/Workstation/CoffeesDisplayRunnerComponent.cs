@@ -109,6 +109,9 @@ namespace Game
             }
         }
 
+        /// <inheritdoc cref="_onSelectCoffee"/>
+        public CoffeeDisplayChannelAsset OnSelectCoffee => _onSelectCoffee;
+
         /// <summary>
         /// Adds a coffee to the display.
         /// </summary>

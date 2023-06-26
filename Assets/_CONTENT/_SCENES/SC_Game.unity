@@ -474,6 +474,7 @@ GameObject:
   - component: {fileID: 295010651}
   - component: {fileID: 295010650}
   - component: {fileID: 295010653}
+  - component: {fileID: 295010654}
   m_Layer: 0
   m_Name: Game Runners
   m_TagString: Untagged
@@ -511,8 +512,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _runOnStartup: 0
+  _gameRef: {fileID: 11400000, guid: 66e31206afbfe4746b7931225df00976, type: 2}
   _coffeeDisplayRunner: {fileID: 295010650}
   _ordersRunner: {fileID: 295010653}
+  _mixRunner: {fileID: 295010654}
 --- !u!4 &295010652
 Transform:
   m_ObjectHideFlags: 0
@@ -546,6 +549,23 @@ MonoBehaviour:
   _onFulfillOrder: {fileID: -3824481573754154886, guid: 6b66573a499727f4e8f3f2fae334e140, type: 2}
   _onFailOrder: {fileID: -7872203062602639550, guid: 6b66573a499727f4e8f3f2fae334e140, type: 2}
   _onGainOrderLevel: {fileID: 5894455056561622345, guid: 6b66573a499727f4e8f3f2fae334e140, type: 2}
+--- !u!114 &295010654
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 295010649}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be9cb6e3b0cbd6243af82f75df7ef681, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _runOnStartup: 0
+  _gameRef: {fileID: 11400000, guid: 66e31206afbfe4746b7931225df00976, type: 2}
+  _onAddMixItem: {fileID: 4614754428513108971, guid: ff120f37335cab64890a8b508e2b91eb, type: 2}
+  _onUpdateMix: {fileID: 5707841458014908448, guid: ff120f37335cab64890a8b508e2b91eb, type: 2}
+  _onFlushMix: {fileID: -4404721653831465847, guid: ff120f37335cab64890a8b508e2b91eb, type: 2}
 --- !u!1 &335420220
 GameObject:
   m_ObjectHideFlags: 0
@@ -3126,6 +3146,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -29.993896
       objectReference: {fileID: 0}
+    - target: {fileID: 2438155248908804902, guid: bd8ca354c30c2f74f926932bb35b5f5d, type: 3}
+      propertyPath: _onClearMix
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 3870530554089708879, guid: bd8ca354c30c2f74f926932bb35b5f5d, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3311,6 +3335,10 @@ PrefabInstance:
     - target: {fileID: 8235446657680310259, guid: 6a117a611ef53b5458eedeeea1ccde37, type: 3}
       propertyPath: m_Name
       value: QTE
+      objectReference: {fileID: 0}
+    - target: {fileID: 8235446657680310259, guid: 6a117a611ef53b5458eedeeea1ccde37, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8472886706455392858, guid: 6a117a611ef53b5458eedeeea1ccde37, type: 3}
       propertyPath: m_AnchoredPosition.x

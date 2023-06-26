@@ -15,4 +15,7 @@ MonoBehaviour:
   _customName: "Indon\xE9sie"
   _description: 
   _sprite: {fileID: 21300000, guid: cb6a951c477d31143a0185353882bf7f, type: 3}
-  _color: {r: 1, g: 1, b: 1, a: 1}
+  _backgroundColor: {r: 0.5921569, g: 0.8000001, b: 0.5176471, a: 1}
+  _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}
+  _mixAreaPosition: 0.5
+  _mixAreaSize: 0.25

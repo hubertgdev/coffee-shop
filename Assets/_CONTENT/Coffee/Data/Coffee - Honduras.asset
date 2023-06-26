@@ -14,5 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _customName: Honduras
   _description: 
-  _sprite: {fileID: 21300000, guid: 58c5cee46dd841240b9a58ec10e6fc0c, type: 3}
-  _color: {r: 1, g: 1, b: 1, a: 1}
+  _sprite: {fileID: 21300000, guid: fed3f83b8d4b6bd4da5bd7b0876f9464, type: 3}
+  _backgroundColor: {r: 0.9843138, g: 0.78823537, b: 0.43529415, a: 1}
+  _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}
+  _mixAreaPosition: 0.5
+  _mixAreaSize: 0.25

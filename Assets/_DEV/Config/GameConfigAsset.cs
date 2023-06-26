@@ -18,6 +18,9 @@ namespace Game
         [SerializeField]
         private OrdersConfigAsset _orders = null;
 
+        [SerializeField]
+        private MixConfigAsset _mix = null;
+
         #endregion
 
 
@@ -28,6 +31,9 @@ namespace Game
 
         /// <inheritdoc cref="_orders"/>
         public OrdersConfigAsset Orders => _orders;
+
+        /// <inheritdoc cref="_mix"/>
+        public MixConfigAsset Mix => _mix;
 
         #endregion
 

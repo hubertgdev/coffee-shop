@@ -22,8 +22,17 @@ namespace Game
         private Sprite _sprite = null;
 
         [SerializeField]
-        [Tooltip("Used for debug purposes.")]
-        private Color _color = Color.white;
+        [Tooltip("Used to identify it in the mix module.")]
+        private Color _backgroundColor = Color.white;
+
+        [SerializeField]
+        private Color _textColor = Color.white;
+
+        [SerializeField]
+        private float _mixAreaPosition = .5f;
+
+        [SerializeField]
+        private float _mixAreaSize = .25f;
 
         #endregion
 
@@ -39,8 +48,17 @@ namespace Game
         /// <inheritdoc cref="_sprite"/>
         public Sprite Sprite => _sprite;
 
-        /// <inheritdoc cref="_color"/>
-        public Color Color => _color;
+        /// <inheritdoc cref="_backgroundColor"/>
+        public Color BackgroundColor => _backgroundColor;
+
+        /// <inheritdoc cref="_textColor"/>
+        public Color TextColor => _textColor;
+
+        /// <inheritdoc cref="_mixAreaPosition"/>
+        public float MixAreaPosition => _mixAreaPosition;
+
+        /// <inheritdoc cref="_mixAreaSize"/>
+        public float MixAreaSize => _mixAreaSize;
 
         #endregion
 

@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3870530554089708879}
+  - component: {fileID: 2438155248908804902}
   m_Layer: 5
   m_Name: PF_UI_Mix
   m_TagString: Untagged
@@ -38,6 +39,23 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 300, y: -40}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &2438155248908804902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421500421310339730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd4ebe324ab1a5d4eab7305f4138b203, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _gameRef: {fileID: 11400000, guid: 66e31206afbfe4746b7931225df00976, type: 2}
+  _gaugeTransform: {fileID: 1796750175345942948}
+  _mixItemPrefab: {fileID: 3370168805447835946, guid: 7dace5f167886c2459854b8cb9ffec61, type: 3}
+  _onUpdateMix: {fileID: 5707841458014908448, guid: ff120f37335cab64890a8b508e2b91eb, type: 2}
+  _onFlushMix: {fileID: -4404721653831465847, guid: ff120f37335cab64890a8b508e2b91eb, type: 2}
 --- !u!1 &9116492338617629171
 GameObject:
   m_ObjectHideFlags: 0

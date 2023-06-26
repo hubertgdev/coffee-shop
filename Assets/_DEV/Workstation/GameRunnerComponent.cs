@@ -9,6 +9,7 @@ namespace Game
     [AddComponentMenu("Game/Game Runner (main runner)")]
     [RequireComponent(typeof(CoffeesDisplayRunnerComponent))]
     [RequireComponent(typeof(OrdersRunnerComponent))]
+    [RequireComponent(typeof(MixRunnerComponent))]
     public class GameRunnerComponent : RunnerComponent
     {
 
@@ -22,6 +23,9 @@ namespace Game
 
         [SerializeField]
         private OrdersRunnerComponent _ordersRunner = null;
+
+        [SerializeField]
+        private MixRunnerComponent _mixRunner = null;
 
         /// <summary>
         /// The number of orders to fulfill before unlocking a new coffee in the display.
@@ -43,6 +47,9 @@ namespace Game
 
             if (_ordersRunner == null)
                 _ordersRunner = GetComponent<OrdersRunnerComponent>();
+
+            if (_mixRunner == null)
+                _mixRunner = GetComponent<MixRunnerComponent>();
         }
 
         /// <summary>
@@ -51,14 +58,18 @@ namespace Game
         private void OnEnable()
         {
             _ordersRunner.OnFulfillOrder.AddListener(HandleOrderFulfilled);
+            _coffeeDisplayRunner.OnSelectCoffee.AddListener(HandleSelectCoffee);
+            _mixRunner.OnFlushMix.AddListener(HandleFlushMix);
         }
 
         /// <summary>
         /// Called when this component is disabled.
         /// </summary>
-        private void OnDdisable()
+        private void OnDisable()
         {
             _ordersRunner.OnFulfillOrder.RemoveListener(HandleOrderFulfilled);
+            _coffeeDisplayRunner.OnSelectCoffee.RemoveListener(HandleSelectCoffee);
+            _mixRunner.OnFlushMix.AddListener(HandleFlushMix);
         }
 
         /// <inheritdoc cref="RunnerComponent.OnRunStart"/>
@@ -66,6 +77,7 @@ namespace Game
         {
             _coffeeDisplayRunner.IsRunning = true;
             _ordersRunner.IsRunning = true;
+            _mixRunner.IsRunning = true;
 
             _ordersBeforeUnlockCoffee = _gameRef.Config.CoffeesDisplay.CoffeeUnlockInterval;
             _ordersRunner.GenerateOrder(_coffeeDisplayRunner.Coffees);
@@ -76,6 +88,7 @@ namespace Game
         {
             _coffeeDisplayRunner.IsRunning = false;
             _ordersRunner.IsRunning = false;
+            _mixRunner.IsRunning = false;
         }
 
         /// <summary>
@@ -103,6 +116,27 @@ namespace Game
                 _coffeeDisplayRunner.UnlockCoffee();
                 _ordersBeforeUnlockCoffee = _gameRef.Config.CoffeesDisplay.CoffeeUnlockInterval;
             }
+        }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="coffeeInfo"></param>
+        private void HandleSelectCoffee(CoffeeDisplayEventInfo coffeeInfo)
+        {
+            _mixRunner.SelectedCoffee = coffeeInfo.coffee;
+        }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        /// <param name="mix"></param>
+        private void HandleFlushMix(MixItem[] mix)
+        {
+            if (mix.Length <= 0)
+                return;
+
+            Debug.LogWarning("@todo Process mix");
         }
 
         #endregion

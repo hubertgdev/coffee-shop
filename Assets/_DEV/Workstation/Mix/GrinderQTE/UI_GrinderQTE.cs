@@ -18,22 +18,24 @@ namespace Game
 
         [SerializeField]
         private RectTransform _validAreaTransform = null;
+        public RectTransform ValidAreaTransform => _validAreaTransform;
 
         [SerializeField]
         private RectTransform _cursorTransform = null;
+        public RectTransform CursorTransform => _cursorTransform;
 
-//#if UNITY_EDITOR
-//        [Header("/!\\ DEBUG")]
+        //#if UNITY_EDITOR
+        //        [Header("/!\\ DEBUG")]
 
-//        [SerializeField, Range(0, 1f)]
-//        private float _areaPosition = .5f;
+        //        [SerializeField, Range(0, 1f)]
+        //        private float _areaPosition = .5f;
 
-//        [SerializeField, Range(0, 1f)]
-//        private float _areaSize = .2f;
+        //        [SerializeField, Range(0, 1f)]
+        //        private float _areaSize = .2f;
 
-//        [SerializeField, Range(0, 1f)]
-//        private float _cursorPosition = 0f;
-//#endif
+        //        [SerializeField, Range(0, 1f)]
+        //        private float _cursorPosition = 0f;
+        //#endif
 
         #endregion
 

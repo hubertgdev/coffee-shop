@@ -16,34 +16,37 @@ namespace Game
         #region Fields
 
         [SerializeField]
+        private CoffeeAsset _coffee = null;
+
+        [SerializeField]
+        private float _quantity = 0f;
+
+        [Header("UI Components")]
+
+        [SerializeField]
         private Image _background = null;
 
         [SerializeField]
-        private TMP_Text _label = null;
+        private Image _coffeeSprite = null;
+
+        [SerializeField]
+        private TMP_Text _nameText = null;
+
+        [SerializeField]
+        private TMP_Text _quantityText = null;
 
         #endregion
 
 
-        #region Lifecycle
-
-        /// <summary>
-        /// Called when this component is loaded.
-        /// </summary>
-        private void Awake()
-        {
-            if (_background == null)
-                _background = GetComponentInChildren<Image>();
-
-            if (_label == null)
-                _label = GetComponentInChildren<TMP_Text>();
-        }
+        #region Lifecyclex
 
         /// <summary>
         /// Called when this component changes.
         /// </summary>
         private void OnValidate()
         {
-            Awake();
+            Coffee = _coffee;
+            Quantity = _quantity;
         }
 
         #endregion
@@ -51,20 +54,28 @@ namespace Game
 
         #region Public API
 
-        /// <summary>
-        /// Gets/sets the color of the represented mix item.
-        /// </summary>
-        public Color Color
+        public CoffeeAsset Coffee
         {
-            get => _background.color;
-            set => _background.color = value;
+            get => _coffee;
+            set
+            {
+                _coffee = value;
+                _background.color = _coffee != null ? _coffee.BackgroundColor : Color.white;
+                _coffeeSprite.sprite = _coffee != null ? _coffee.Sprite : null;
+                _nameText.text = _coffee != null ? _coffee.Name : "Unknown";
+                _nameText.color = _coffee != null ? _coffee.TextColor : Color.black;
+                _quantityText.color = _nameText.color;
+            }
         }
 
-        /// <inheritdoc cref="_label"/>
-        public string Label
+        public float Quantity
         {
-            get => _label.text;
-            set => _label.text = value;
+            get => _quantity;
+            set
+            {
+                _quantity = value;
+                _quantityText.text = $"{_quantity:F0}g";
+            }
         }
 
         #endregion

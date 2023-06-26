@@ -50,6 +50,8 @@ namespace Game
         /// </summary>
         private GameInputs _gameInputs = null;
 
+        private bool _drawerOpen = false;
+
         #endregion
 
 
@@ -93,6 +95,14 @@ namespace Game
         #endregion
 
 
+        #region Public API
+
+        /// <inheritdoc cref="_drawerOpen"/>
+        public bool DrawerOpen => _drawerOpen;
+
+        #endregion
+
+
         #region Private API
 
         /// <summary>
@@ -119,7 +129,8 @@ namespace Game
         /// <param name="ctx"></param>
         private void HandleDrawerOpen(InputAction.CallbackContext ctx)
         {
-            OnDrawer?.Invoke(true);
+            _drawerOpen = true;
+            OnDrawer?.Invoke(_drawerOpen);
         }
 
         /// <summary>
@@ -128,7 +139,8 @@ namespace Game
         /// <param name="ctx"></param>
         private void HandleDrawerClose(InputAction.CallbackContext ctx)
         {
-            OnDrawer?.Invoke(false);
+            _drawerOpen = false;
+            OnDrawer?.Invoke(_drawerOpen);
         }
 
         /// <summary>

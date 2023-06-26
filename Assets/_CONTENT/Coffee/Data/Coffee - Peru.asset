@@ -15,4 +15,7 @@ MonoBehaviour:
   _customName: "P\xE9rou"
   _description: 
   _sprite: {fileID: 21300000, guid: 5dab9f962a7f8b9469f66caf14565d32, type: 3}
-  _color: {r: 1, g: 1, b: 1, a: 1}
+  _backgroundColor: {r: 0.9686275, g: 0.6784314, b: 0.30980393, a: 1}
+  _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}
+  _mixAreaPosition: 0.5
+  _mixAreaSize: 0.25
