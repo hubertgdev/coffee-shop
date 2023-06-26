@@ -15,6 +15,9 @@ namespace Game
         [SerializeField]
         private CoffeesDisplayConfigAsset _coffeesDisplay = null;
 
+        [SerializeField]
+        private OrdersConfigAsset _orders = null;
+
         #endregion
 
 
@@ -22,6 +25,9 @@ namespace Game
 
         /// <inheritdoc cref="_coffeesDisplay"/>
         public CoffeesDisplayConfigAsset CoffeesDisplay => _coffeesDisplay;
+
+        /// <inheritdoc cref="_orders"/>
+        public OrdersConfigAsset Orders => _orders;
 
         #endregion
 

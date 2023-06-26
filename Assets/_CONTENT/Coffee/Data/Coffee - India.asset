@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _customName: Inde
   _description: 
-  _sprite: {fileID: 21300000, guid: 3b3df68b6d38e4f4e82b6cc6775d3031, type: 3}
+  _sprite: {fileID: 21300000, guid: 79c202727ad1ad4468bef79e9afe79c6, type: 3}
   _color: {r: 1, g: 1, b: 1, a: 1}

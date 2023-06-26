@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _customName: "Indon\xE9sie"
   _description: 
-  _sprite: {fileID: 21300000, guid: 3b3df68b6d38e4f4e82b6cc6775d3031, type: 3}
+  _sprite: {fileID: 21300000, guid: cb6a951c477d31143a0185353882bf7f, type: 3}
   _color: {r: 1, g: 1, b: 1, a: 1}

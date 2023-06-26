@@ -36,6 +36,11 @@ namespace Game
         private List<CoffeeAsset> _coffeeAssets = new List<CoffeeAsset>();
 
         /// <summary>
+        /// The list of all coffees to unlock.
+        /// </summary>
+        private Queue<CoffeeAsset> _coffeesToUnlock = new Queue<CoffeeAsset>();
+
+        /// <summary>
         /// The index of the selected coffee in the display.
         /// </summary>
         private int _selectedCoffeeIndex = -1;
@@ -54,6 +59,9 @@ namespace Game
 
             foreach (CoffeeAsset coffee in _gameRef.Config.CoffeesDisplay.CoffeesAvailableOnStartup)
                 AddCoffee(coffee);
+
+            foreach (CoffeeAsset coffee in _gameRef.Config.CoffeesDisplay.CoffeesToUnlock)
+                _coffeesToUnlock.Enqueue(coffee);
         }
 
         /// <summary>
@@ -84,6 +92,9 @@ namespace Game
 
         #region Public API
 
+        /// <inheritdoc cref="_coffeeAssets"/>
+        public CoffeeAsset[] Coffees => _coffeeAssets.ToArray();
+
         /// <inheritdoc cref="_selectedCoffeeIndex"/>
         public int SelectedCoffeeIndex
         {
@@ -110,6 +121,19 @@ namespace Game
             int index = _coffeeAssets.Count;
             _coffeeAssets.Insert(index, coffee);
             _onAddCoffee.Invoke(new CoffeeDisplayEventInfo(coffee, index, true));
+        }
+
+        /// <summary>
+        /// Unlock the next coffee.
+        /// </summary>
+        /// <returns>Returns true if there's still a coffee to unlock.</returns>
+        public bool UnlockCoffee()
+        {
+            if (_coffeesToUnlock.Count <= 0)
+                return false;
+
+            AddCoffee(_coffeesToUnlock.Dequeue());
+            return true;
         }
 
         /// <summary>
