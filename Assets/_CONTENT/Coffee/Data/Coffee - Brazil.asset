@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c112d5818b11058478ccc0a655d2bf58, type: 3}
-  m_Name: Test Coffee
+  m_Name: Coffee - Brazil
   m_EditorClassIdentifier: 
-  _customName: 
+  _customName: "Br\xE9sil"
   _description: 
   _sprite: {fileID: 21300000, guid: 3b3df68b6d38e4f4e82b6cc6775d3031, type: 3}
   _color: {r: 1, g: 1, b: 1, a: 1}

@@ -24,6 +24,9 @@ namespace Game
         [SerializeField]
         private TMP_Text _label = null;
 
+        [SerializeField]
+        private Sprite _defaultIcon = null;
+
         #endregion
 
 
@@ -63,14 +66,15 @@ namespace Game
 
         #region Public API
 
+        /// <inheritdoc cref="_coffeeAsset"/>
         public CoffeeAsset Coffee
         {
             get => _coffeeAsset;
             set
             {
                 _coffeeAsset = value;
-                _icon.sprite = _coffeeAsset != null ? _coffeeAsset.Sprite : null;
-                _label.text = _coffeeAsset != null ? _coffeeAsset.Name : "Unknown";
+                _icon.sprite = _coffeeAsset != null ? _coffeeAsset.Sprite : _defaultIcon;
+                _label.text = _coffeeAsset != null ? _coffeeAsset.Name : string.Empty;
             }
         }
 

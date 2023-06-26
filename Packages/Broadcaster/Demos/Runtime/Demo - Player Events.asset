@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2b7493b7c9199947ada01e20111f3a6, type: 3}
+  m_Name: Demo - Player Events
+  m_EditorClassIdentifier: 
+  _channels:
+  - {fileID: 1062053376137591533}
+  - {fileID: 5108049754473235000}
+  _description: 'Events from player actions.
+
+    This is a demo asset, meant to
+    illustrates how to use the Broadcaster package.'
+--- !u!114 &1062053376137591533
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cc245c7646650ac48880bdbeabced1ac, type: 3}
+  m_Name: OnJump
+  m_EditorClassIdentifier: 
+  _description: 'Called when the player jumps.
+
+    This is a void channel asset,
+    meaning the event is parameterless.'
+  _onTrigger:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &5108049754473235000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be496d7228de67446b51f9a62e4e6070, type: 3}
+  m_Name: OnMove
+  m_EditorClassIdentifier: 
+  _description: 'Called when the player moves.
+
+    This is a custom channel asset
+    type, which takes a PlayerMovementInfo struct as parameter. It illustrates how
+    to create custom channel asset types, and its associated custom editor.'
+  _onTrigger:
+    m_PersistentCalls:
+      m_Calls: []

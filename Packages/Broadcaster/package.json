@@ -1,0 +1,14 @@
+{
+  "name": "com.side-xp.broadcaster",
+  "version": "1.1.2",
+  "description": "Asset-based communication system.",
+  "displayName": "SideXP - Broadcaster",
+  "unity": "2020.3",
+  "author": {
+    "name": "Hubert Grossin",
+    "email": "contact@muffindev.com",
+    "url": "https://muffindev.com"
+  },
+  "licensesUrl": "http://creativecommons.org/licenses/by/4.0",
+  "type": "library"
+}

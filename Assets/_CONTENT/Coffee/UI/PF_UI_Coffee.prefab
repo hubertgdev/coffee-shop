@@ -66,7 +66,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 21300000, guid: a3fb911fc46be5941bd6b6ae3ae116e7, type: 3}
   m_Type: 0
   m_PreserveAspect: 1
   m_FillCenter: 1
@@ -142,7 +142,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Unknown
+  m_text: 
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b4981cdbca0087f418f5f2322e668966, type: 2}
   m_sharedMaterial: {fileID: 1447755788383021105, guid: b4981cdbca0087f418f5f2322e668966, type: 2}
@@ -265,3 +265,4 @@ MonoBehaviour:
   _coffeeAsset: {fileID: 0}
   _icon: {fileID: 6309960204431837298}
   _label: {fileID: 8042859710642288848}
+  _defaultIcon: {fileID: 21300000, guid: a3fb911fc46be5941bd6b6ae3ae116e7, type: 3}

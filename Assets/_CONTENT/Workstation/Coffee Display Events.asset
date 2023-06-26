@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8435425617203943984
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b932fa01833da4ab7da55be96bfab5, type: 3}
+  m_Name: On Remove Coffee
+  m_EditorClassIdentifier: 
+  _description: Called when a coffee is removed from the display.
+  _onTrigger:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &-1566480840157030624
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b932fa01833da4ab7da55be96bfab5, type: 3}
+  m_Name: On Select Coffee
+  m_EditorClassIdentifier: 
+  _description: Called when the selected coffee changes in the display.
+  _onTrigger:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2b7493b7c9199947ada01e20111f3a6, type: 3}
+  m_Name: Coffee Display Events
+  m_EditorClassIdentifier: 
+  _channels:
+  - {fileID: 681843941325433050}
+  - {fileID: -8435425617203943984}
+  - {fileID: -1566480840157030624}
+  _description: 
+--- !u!114 &681843941325433050
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9b932fa01833da4ab7da55be96bfab5, type: 3}
+  m_Name: On Add Coffee
+  m_EditorClassIdentifier: 
+  _description: Called when a coffee is added to the display.
+  _onTrigger:
+    m_PersistentCalls:
+      m_Calls: []

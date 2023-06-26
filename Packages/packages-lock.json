@@ -1,5 +1,18 @@
 {
   "dependencies": {
+    "com.side-xp.broadcaster": {
+      "version": "file:Broadcaster",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.side-xp.core": {
+      "version": "git@gitlab.com:sideways-experiments/frameworks/unity/library/core.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "48d222144af64df2330d77cd0476c049f163c651"
+    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 0,
