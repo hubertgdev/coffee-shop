@@ -1,0 +1,17 @@
+{
+    "name": "SideXP.Unity.Broadcaster.Demos",
+    "rootNamespace": "",
+    "references": [
+        "SideXP.Unity.Core",
+        "SideXP.Unity.Broadcaster"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

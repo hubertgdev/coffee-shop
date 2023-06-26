@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e43490b20b8d124bbbcc02183d15fb8, type: 3}
+  m_Name: Orders - Default
+  m_EditorClassIdentifier: 
+  _measureQuantity: 50
+  _minQuantityBonus: 10
+  _maxQuantityBonus: 50
+  _minQuantityMalus: 10
+  _maxQuantityMalus: 100
+  _levelOnStartup: 0
+  _levelIncreaseInterval: 6
+  _difficulties:
+  - itemsCount: 1
+    measures: 5
+    money: 10
+    moneyBonus: 14
+    moneyMalus: 2
+    satisfaction: 0.005
+    satisfactionBonus: 0.01
+    satisfactionMalus: 0.06
+  - itemsCount: 1
+    measures: 8
+    money: 15
+    moneyBonus: 20
+    moneyMalus: 6
+    satisfaction: 0.008
+    satisfactionBonus: 0.015
+    satisfactionMalus: 0.08
+  - itemsCount: 1
+    measures: 8
+    money: 20
+    moneyBonus: 26
+    moneyMalus: 6
+    satisfaction: 0.01
+    satisfactionBonus: 0.015
+    satisfactionMalus: 0.11
+  - itemsCount: 2
+    measures: 5
+    money: 16
+    moneyBonus: 22
+    moneyMalus: 5
+    satisfaction: 0.014
+    satisfactionBonus: 0.02
+    satisfactionMalus: 0.14
+  - itemsCount: 2
+    measures: 8
+    money: 24
+    moneyBonus: 30
+    moneyMalus: 7
+    satisfaction: 0.016
+    satisfactionBonus: 0.021
+    satisfactionMalus: 0.16
+  - itemsCount: 2
+    measures: 8
+    money: 30
+    moneyBonus: 40
+    moneyMalus: 5
+    satisfaction: 0.02
+    satisfactionBonus: 0.03
+    satisfactionMalus: 0.2
+  - itemsCount: 3
+    measures: 5
+    money: 34
+    moneyBonus: 40
+    moneyMalus: 7
+    satisfaction: 0.025
+    satisfactionBonus: 0.036
+    satisfactionMalus: 0.2
+  - itemsCount: 3
+    measures: 8
+    money: 39
+    moneyBonus: 49
+    moneyMalus: 9
+    satisfaction: 0.028
+    satisfactionBonus: 0.04
+    satisfactionMalus: 0.25
+  - itemsCount: 3
+    measures: 8
+    money: 46
+    moneyBonus: 60
+    moneyMalus: 10
+    satisfaction: 0.032
+    satisfactionBonus: 0.046
+    satisfactionMalus: 0.32

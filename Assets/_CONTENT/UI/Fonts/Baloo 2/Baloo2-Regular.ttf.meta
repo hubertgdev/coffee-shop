@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: f9f286bbf8fe4cf4cbf954e1e5e33631
+TrueTypeFontImporter:
+  externalObjects: {}
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Baloo 2
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 992c34c43a4a94046ac331ddcb594bbb, type: 3}
+  - {fileID: 12800000, guid: 63c7c66366af1cc4f85117b1e2f4fd20, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

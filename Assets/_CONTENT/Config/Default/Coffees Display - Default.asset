@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec93c11ce87c20d48be75cdd5a0c65d0, type: 3}
+  m_Name: Coffees Display - Default
+  m_EditorClassIdentifier: 
+  _coffeeUnlockInterval: 9
+  _coffeesAvailableOnStartup:
+  - {fileID: 11400000, guid: 23447b1d7aca51241b0edc503470f4f9, type: 2}
+  - {fileID: 11400000, guid: 7d4af7ecb760bd04eb1156fe6da0f660, type: 2}
+  _coffeesToUnlock:
+  - {fileID: 11400000, guid: 681442ef83778d944a7c24e3418bfd80, type: 2}
+  - {fileID: 11400000, guid: cb44274f15efbf04a850048f0c5ec6ef, type: 2}
+  - {fileID: 11400000, guid: 45da7362694b013469729a024924a562, type: 2}
+  - {fileID: 11400000, guid: b6f8253fd70b98144b1e802d8658b3db, type: 2}
+  - {fileID: 11400000, guid: bd2c07dc242c02a4193a4dd8d70469e6, type: 2}
+  - {fileID: 11400000, guid: 45dd85be02dc08544be1c706e047bd62, type: 2}
