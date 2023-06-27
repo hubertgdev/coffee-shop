@@ -18,6 +18,9 @@ namespace Game
         private RectTransform _coffeesItemsContainer = null;
 
         [SerializeField]
+        private RectTransform _displayContainer = null;
+
+        [SerializeField]
         private RectTransform _selectionFrameTransform = null;
 
         [Header("Watched Events")]
@@ -103,9 +106,8 @@ namespace Game
         {
             _selectionFrameTransform.gameObject.SetActive(true);
             Vector2 position = _coffeeItems[index].GetComponent<RectTransform>().anchoredPosition;
-            Vector2 offset = _coffeesItemsContainer.offsetMin;
-            offset.y -= offset.y;
-            position += offset;
+            Vector2 offset = _displayContainer.offsetMin;
+            position.x += offset.x;
             _selectionFrameTransform.anchoredPosition = position;
         }
 

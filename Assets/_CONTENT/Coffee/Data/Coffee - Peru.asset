@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Coffee - Peru
   m_EditorClassIdentifier: 
   _customName: "P\xE9rou"
-  _description: 
+  _description: "Le caf\xE9 est la 2\xE8me agriculture la plus \xE9tendue au P\xE9rou,
+    apr\xE8s celle du riz.  On y produit exclusivement de l'arabica, avec une qualit\xE9
+    reconnue mondialement."
   _sprite: {fileID: 21300000, guid: 5dab9f962a7f8b9469f66caf14565d32, type: 3}
   _backgroundColor: {r: 0.9686275, g: 0.6784314, b: 0.30980393, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}

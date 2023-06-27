@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f7d6ee8fc0f85974d85283c845f97b91, type: 3}
   m_Name: Mix - Default
   m_EditorClassIdentifier: 
-  _grindSpeed: 0.03
+  _grindSpeed: 0.08
+  _minQuantity: 50
   _maxQuantity: 500

@@ -69,6 +69,9 @@ namespace Game
         /// <inheritdoc cref="_onFulfillOrder"/>
         public OrderChannelAsset OnFulfillOrder => _onFulfillOrder;
 
+        /// <inheritdoc cref="_order"/>
+        public Order CurrentOrder => _order;
+
         /// <summary>
         /// Marks the current order as completed.
         /// </summary>
@@ -82,7 +85,6 @@ namespace Game
             if (success)
             {
                 _onFulfillOrder.Invoke(_order);
-
 
                 _fulfilledOrders++;
                 if (_fulfilledOrders >= _gameRef.Config.Orders.LevelIncreaseInterval && _orderLevel < _gameRef.Config.Orders.Difficulties.Length - 1)
@@ -151,7 +153,7 @@ namespace Game
             for (int i = 0; i < itemsMeasures.Count; i++)
                 orderItems[i] = new OrderItem(itemsMeasures[i].Item1, itemsMeasures[i].Item2);
 
-            _order = new Order(orderItems);
+            _order = new Order(orderItems, difficulty);
             _onSetOrder.Invoke(_order);
             return true;
         }

@@ -53,8 +53,8 @@ namespace Game
                 foreach (OrderItem item in order.Items)
                 {
                     if (!string.IsNullOrEmpty(text))
-                        text += "\n";
-                    text += $"- {item.Measures * _gameRef.Config.Orders.MeasureQuantity:F0}g {item.Coffee.Name}";
+                        text += ", ";
+                    text += $"{item.Measures * _gameRef.Config.Orders.MeasureQuantity:F0}g {item.Coffee.Name}";
                 }
                 _text.text = text;
             }
