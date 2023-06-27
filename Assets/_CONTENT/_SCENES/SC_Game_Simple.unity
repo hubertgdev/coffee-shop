@@ -1725,7 +1725,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _gameRef: {fileID: 11400000, guid: 66e31206afbfe4746b7931225df00976, type: 2}
   _grinderSpeed: 18
-  _lerpSpeed: 0.018
+  _lerpSpeed: 6
   _handle: {fileID: 84384534}
 --- !u!1 &2066176416
 GameObject:

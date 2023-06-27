@@ -199,7 +199,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "M\xE9lange"
+  m_text: "M\xE9lange (500g max.)"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8a2a0c88861d56c4384f866759917f86, type: 2}
   m_sharedMaterial: {fileID: -4191324430668977275, guid: 8a2a0c88861d56c4384f866759917f86, type: 2}

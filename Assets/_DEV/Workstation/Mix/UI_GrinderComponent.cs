@@ -19,8 +19,8 @@ namespace Game
         [Tooltip("The angle to add when grind input is used (in °/s).")]
         private float _grinderSpeed = 3f;
 
-        [SerializeField, Range(0, 1f)]
-        private float _lerpSpeed = .05f;
+        [SerializeField]
+        private float _lerpSpeed = 0.2f * 60f;
 
         [SerializeField]
         private Transform _handle = null;
@@ -45,7 +45,7 @@ namespace Game
 
         private void Update()
         {
-            _angle = Mathf.Lerp(_angle, _expectedAngle, _lerpSpeed);
+            _angle = Mathf.Lerp(_angle, _expectedAngle, _lerpSpeed * Time.deltaTime);
             _handle.rotation = Quaternion.AngleAxis(_angle, Vector3.forward);
         }
 
