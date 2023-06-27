@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Coffee - Colombia
   m_EditorClassIdentifier: 
   _customName: Colombie
-  _description: 
+  _description: "Le caf\xE9 de Colombie fait partie des meilleurs arabicas au monde,
+    et et consid\xE9r\xE9 comme \"l'or noir\" du pays tant il repr\xE9sente une part
+    importante de son \xE9conomie."
   _sprite: {fileID: 21300000, guid: d9939e922e0ed0445b7a027459e67a83, type: 3}
   _backgroundColor: {r: 1, g: 0.8588236, b: 0.6784314, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}

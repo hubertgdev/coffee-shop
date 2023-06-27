@@ -2230,6 +2230,10 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2959701678690204444, guid: ee39227fc375e05409c4e8d8d389e740, type: 3}
+      propertyPath: _coffee
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4830605433067609129, guid: ee39227fc375e05409c4e8d8d389e740, type: 3}
       propertyPath: m_Name
       value: Coffees Display
@@ -2337,7 +2341,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1365635511480875831, guid: bd8ca354c30c2f74f926932bb35b5f5d, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -29.99002
+      value: -29.98999
       objectReference: {fileID: 0}
     - target: {fileID: 2438155248908804902, guid: bd8ca354c30c2f74f926932bb35b5f5d, type: 3}
       propertyPath: _onClearMix
@@ -2443,7 +2447,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 279094464142882176, guid: 6a117a611ef53b5458eedeeea1ccde37, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -30.00003
+      value: -30
       objectReference: {fileID: 0}
     - target: {fileID: 8235446657680310258, guid: 6a117a611ef53b5458eedeeea1ccde37, type: 3}
       propertyPath: m_Pivot.x

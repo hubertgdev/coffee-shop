@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Coffee - Vietnam
   m_EditorClassIdentifier: 
   _customName: Vietnam
-  _description: 
+  _description: "Le Vietnam est le 2\xE8me plus gros exportateur de caf\xE9 apr\xE8s
+    le Br\xE9sil. On y produit cependant essentiellement du robusta, utilis\xE9 g\xE9n\xE9ralement
+    pour des m\xE9langes ou du caf\xE9 soluble."
   _sprite: {fileID: 21300000, guid: 58c5cee46dd841240b9a58ec10e6fc0c, type: 3}
   _backgroundColor: {r: 0.91372555, g: 0.7568628, b: 0.56078434, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}

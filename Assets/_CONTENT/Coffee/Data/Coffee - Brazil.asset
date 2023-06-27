@@ -13,7 +13,9 @@ MonoBehaviour:
   m_Name: Coffee - Brazil
   m_EditorClassIdentifier: 
   _customName: "Br\xE9sil"
-  _description: 
+  _description: "Bien que la plante ait \xE9t\xE9 import\xE9 au Br\xE9sil, c'est
+    aujourd'hui le premier pays exportateur de caf\xE9, repr\xE9sentant 32% de la
+    production mondiale."
   _sprite: {fileID: 21300000, guid: 06fa784e391fd6747affa8a9e5095608, type: 3}
   _backgroundColor: {r: 0.93725497, g: 0.77647066, b: 0.56078434, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}

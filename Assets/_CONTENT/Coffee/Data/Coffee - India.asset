@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Coffee - India
   m_EditorClassIdentifier: 
   _customName: Inde
-  _description: 
+  _description: "Certaines r\xE9gions de l'Inde sont parfaitement adapt\xE9es \xE0
+    l'exploitation du caf\xE9, donnant chacune un caract\xE8re diff\xE9rent au produit."
   _sprite: {fileID: 21300000, guid: 79c202727ad1ad4468bef79e9afe79c6, type: 3}
   _backgroundColor: {r: 0.9803922, g: 0.7960785, b: 0.5058824, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}

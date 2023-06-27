@@ -13,7 +13,8 @@ MonoBehaviour:
   m_Name: Coffee - Honduras
   m_EditorClassIdentifier: 
   _customName: Honduras
-  _description: 
+  _description: "Le caf\xE9 du Honduras a la r\xE9putation d'\xEAtre doux et peu
+    acide, mais tr\xE8s ar\xF4matique, ce qui le rend id\xE9al pour des m\xE9langes."
   _sprite: {fileID: 21300000, guid: fed3f83b8d4b6bd4da5bd7b0876f9464, type: 3}
   _backgroundColor: {r: 0.9843138, g: 0.78823537, b: 0.43529415, a: 1}
   _textColor: {r: 0, g: 0, b: 0, a: 0.7490196}
