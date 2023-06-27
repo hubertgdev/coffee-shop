@@ -15,3 +15,4 @@ MonoBehaviour:
   _coffeesDisplay: {fileID: 11400000, guid: 68a4df57f4a1ad24989e0a1eb3c26bef, type: 2}
   _orders: {fileID: 11400000, guid: 7c5a1975d1621c447bbff1b868fc1a0b, type: 2}
   _mix: {fileID: 11400000, guid: 7421831aa7c6c7d4d8238c89754fb986, type: 2}
+  _satisfactionOnStartup: 0.1

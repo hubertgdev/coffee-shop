@@ -21,6 +21,11 @@ namespace Game
         [SerializeField]
         private MixConfigAsset _mix = null;
 
+        [Space]
+
+        [SerializeField, Range(0, 1)]
+        private float _satisfactionOnStartup = 1f;
+
         #endregion
 
 
@@ -34,6 +39,9 @@ namespace Game
 
         /// <inheritdoc cref="_mix"/>
         public MixConfigAsset Mix => _mix;
+
+        /// <inheritdoc cref="_satisfactionOnStartup"/>
+        public float SatisfactionOnStartup => _satisfactionOnStartup;
 
         #endregion
 

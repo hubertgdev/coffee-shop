@@ -17,6 +17,9 @@ namespace Game
         [SerializeField]
         private List<OrderItem> _items = new List<OrderItem>();
 
+        [SerializeField]
+        private OrderDifficulty _difficulty = default;
+
         #endregion
 
 
@@ -24,9 +27,10 @@ namespace Game
 
         /// <inheritdoc cref="Order"/>
         /// <param name="items"></param>
-        public Order(IEnumerable<OrderItem> items)
+        public Order(IEnumerable<OrderItem> items, OrderDifficulty difficulty)
         {
             _items.AddRange(items);
+            _difficulty = difficulty;
         }
 
         #endregion
@@ -36,6 +40,9 @@ namespace Game
 
         /// <inheritdoc cref="_items"/>
         public OrderItem[] Items => _items.ToArray();
+
+        /// <inheritdoc cref="_difficulty"/>
+        public OrderDifficulty Difficulty => _difficulty;
 
         /// <summary>
         /// The total quantity required for this order.

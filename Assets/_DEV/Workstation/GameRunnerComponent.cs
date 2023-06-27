@@ -1,3 +1,7 @@
+using SideXP.Broadcaster;
+
+using System.Collections.Generic;
+
 using UnityEngine;
 
 namespace Game
@@ -27,10 +31,20 @@ namespace Game
         [SerializeField]
         private MixRunnerComponent _mixRunner = null;
 
+        [Header("Emitted Events")]
+
+        [SerializeField]
+        private FloatChannelAsset _onSatisfactionChange = null;
+
         /// <summary>
         /// The number of orders to fulfill before unlocking a new coffee in the display.
         /// </summary>
         private int _ordersBeforeUnlockCoffee = 0;
+
+        /// <summary>
+        /// The current satisfaction amount.
+        /// </summary>
+        private float _satisfaction = 0f;
 
         #endregion
 
@@ -79,6 +93,8 @@ namespace Game
             _ordersRunner.IsRunning = true;
             _mixRunner.IsRunning = true;
 
+            _satisfaction = Mathf.Clamp01(_gameRef.Config.SatisfactionOnStartup);
+            _onSatisfactionChange.Invoke(_satisfaction);
             _ordersBeforeUnlockCoffee = _gameRef.Config.CoffeesDisplay.CoffeeUnlockInterval;
             _ordersRunner.GenerateOrder(_coffeeDisplayRunner.Coffees);
         }
@@ -136,7 +152,64 @@ namespace Game
             if (mix.Length <= 0)
                 return;
 
-            Debug.LogWarning("@todo Process mix");
+            List<OrderItem> orderItems = new List<OrderItem>(_ordersRunner.CurrentOrder.Items);
+            float totalQuantityOffset = 0f;
+            float totalQuantity = 0f;
+
+            foreach (MixItem mixItem in mix)
+            {
+                int orderItemIndex = orderItems.FindIndex(oi => oi.Coffee == mixItem.Coffee);
+                totalQuantity += mixItem.Quantity;
+
+                // Skip if the current mix item was not ordered
+                if (orderItemIndex < 0)
+                    continue;
+
+                totalQuantityOffset += mixItem.Quantity - orderItems[orderItemIndex].Measures * _gameRef.Config.Orders.MeasureQuantity;
+                orderItems.RemoveAt(orderItemIndex);
+            }
+
+            // If there's not enough quantity, consider the mix as discarded
+            if (totalQuantity <= _gameRef.Config.Mix.MinQuantity)
+                return;
+
+            // If one or more ordered items are missing in the current mix, or if the order has an offset way too low
+            if (orderItems.Count > 0 || totalQuantityOffset < -_gameRef.Config.Orders.MaxQuantityMalus)
+            {
+                _satisfaction = Mathf.Clamp01(_satisfaction - _ordersRunner.CurrentOrder.Difficulty.satisfactionMalus);
+                Debug.Log("Player receives a malus because of an invalid order");
+                _onSatisfactionChange.Invoke(_satisfaction);
+                _ordersRunner.CompleteOrder(false);
+                _ordersRunner.GenerateOrder(_coffeeDisplayRunner.Coffees);
+                return;
+            }
+
+            float satisfactionGain = _ordersRunner.CurrentOrder.Difficulty.satisfaction;
+            if (totalQuantityOffset >= 0)
+            {
+                if (totalQuantityOffset > _gameRef.Config.Orders.MinQuantityBonus)
+                {
+                    Debug.Log("Player receives a bonus because of an offset of " + totalQuantityOffset);
+                    totalQuantityOffset -= _gameRef.Config.Orders.MinQuantityBonus;
+                    satisfactionGain += _ordersRunner.CurrentOrder.Difficulty.satisfactionBonus * Mathf.Clamp01(totalQuantityOffset / (_gameRef.Config.Orders.MaxQuantityBonus - _gameRef.Config.Orders.MinQuantityBonus));
+                }
+                _ordersRunner.CompleteOrder(true);
+            }
+            else
+            {
+                totalQuantityOffset = Mathf.Abs(totalQuantityOffset);
+                if (totalQuantityOffset > _gameRef.Config.Orders.MinQuantityMalus)
+                {
+                    Debug.Log("Player receives a malus because of an offset of " + totalQuantityOffset);
+                    totalQuantityOffset -= _gameRef.Config.Orders.MinQuantityBonus;
+                    satisfactionGain -= _ordersRunner.CurrentOrder.Difficulty.satisfactionMalus * Mathf.Clamp01(totalQuantityOffset / (_gameRef.Config.Orders.MaxQuantityMalus - _gameRef.Config.Orders.MinQuantityMalus));
+                }
+                _ordersRunner.CompleteOrder(true);
+            }
+
+            _satisfaction = Mathf.Clamp01(_satisfaction + satisfactionGain);
+            _onSatisfactionChange.Invoke(_satisfaction);
+            _ordersRunner.GenerateOrder(_coffeeDisplayRunner.Coffees);
         }
 
         #endregion

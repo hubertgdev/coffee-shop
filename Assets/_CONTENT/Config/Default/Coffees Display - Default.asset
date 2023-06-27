@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec93c11ce87c20d48be75cdd5a0c65d0, type: 3}
   m_Name: Coffees Display - Default
   m_EditorClassIdentifier: 
-  _coffeeUnlockInterval: 9
+  _coffeeUnlockInterval: 8
   _coffeesAvailableOnStartup:
   - {fileID: 11400000, guid: 23447b1d7aca51241b0edc503470f4f9, type: 2}
   - {fileID: 11400000, guid: 7d4af7ecb760bd04eb1156fe6da0f660, type: 2}
