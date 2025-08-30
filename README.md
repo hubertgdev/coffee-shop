@@ -27,6 +27,10 @@ The game is meant to be played with a custom controller (a coffee grinder), but 
 
 ![Screenshot of the livestream](./Docs/stream.png)
 
+## Build
+
+[=> GDrive folder](https://drive.google.com/drive/folders/1bLZyTJFMeB3k6pO-SDe4-yXcVHwa_vjA)
+
 ## Credits
 
 - Noémie Bezier - Controller art
